@@ -1,0 +1,774 @@
+
+<!DOCTYPE html>
+<html lang="es_MX">
+<head>
+    <meta name="theme-color" content="#0159bc">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1,minimum-scale=1,user-scalable=no">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="google-site-verification" content="BRcelmH9MeoXkY9KXbkzJbZCQAZR65FefM47DbXNEUY"/>
+    <meta name="apple-itunes-app" content="app-id=1167698187">
+    <meta name="google-play-app" content="app-id=mx.gob.guanajuato.ecologia.apps.ecoapp">
+
+
+    <meta name="description"
+          content="Sitio web oficial de la Secretaría de Medio Ambiente y Ordenamiento Territorial de Guanajuato, Gobierno del Estado">
+    <meta name="author" content="Secretaría de Medio Ambiente y Ordenamiento Territorial">
+    
+    <!--<base href="http://web-smaot.com/sitio/"/>-->
+    <base href="https://smaot.guanajuato.gob.mx/sitio/"/>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://smaot.guanajuato.gob.mx/sitio/img/favicon-gto2430-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://smaot.guanajuato.gob.mx/sitio/img/favicon-gto2430-16x16.png">
+
+    <!--link rel="shortcut icon" href="https://smaot.guanajuato.gob.mx/gto_2018.ico"-->
+
+
+    <title>Guanajuato | Secretar&iacute;a de Medio Ambiente y Ordenamiento
+        Territorial  - Aviso de Privacidad de la App "Mi Monarca"</title>
+
+    <link rel="stylesheet" href="https://smaot.guanajuato.gob.mx/sitio/js/smart-app-banner/smart-app-banner.css" type="text/css">
+    <script src="https://smaot.guanajuato.gob.mx/sitio/js/smart-app-banner/smart-app-banner.js"></script>
+
+    <script type="text/javascript">
+        var ua = window.navigator.userAgent;
+
+        var iOS = !!ua.match(/iPad/i) || !!ua.match(/iPhone/i);
+        var webkit = !!ua.match(/WebKit/i);
+        var iOSSafari = iOS && webkit && !ua.match(/CriOS/i);
+
+        if (!iOSSafari) {
+            new SmartBanner({
+                daysHidden: 15,   // days to hide banner after close button is clicked (defaults to 15)
+                daysReminder: 90, // days to hide banner after "VIEW" button is clicked (defaults to 90)
+                appStoreLanguage: 'mx', // language code for the App Store (defaults to user's browser language)
+                title: 'ecoapp',
+                author: 'Secretaría de Medio Ambiente y Ordenamiento Territorial',
+                button: 'VER',
+                store: {
+                    android: 'En Google Play',
+                    ios: 'En la App Store'
+                },
+                price: {
+                    android: 'GRATIS',
+                    ios: 'GRATIS'
+                }
+                , theme: 'ios' // put platform type ('ios', 'android', etc.) here to force single theme on all device
+                , icon: 'https://smaot.guanajuato.gob.mx/sitio/img/ecoapp_smart_banner.png' // full path to icon image if not using website icon image
+                // , force: 'ios' // Uncomment for platform emulation
+            });
+        }
+    </script>
+
+    <!-- Latest compiled and minified CSS -->
+    <!-- <link href="https://stackpath.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous"> -->
+    <link rel="stylesheet" media="screen" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.5/css/bootstrap.min.css">
+
+
+    <!-- Optional theme -->
+    <!-- <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="css/bootstrap-theme.min.css"> -->
+    
+    
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
+
+
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <link href="https://smaot.guanajuato.gob.mx/sitio/css/ie10-viewport-bug-workaround.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <!-- <link href="css/estilo_2020.css" rel="stylesheet"> -->
+    <link rel="stylesheet" href="https://smaot.guanajuato.gob.mx/sitio/estilos2022/estilo_2022_swiper.css">
+
+    <link rel="stylesheet"  href="https://smaot.guanajuato.gob.mx/sitio/estilos2022/estilo_2022.css">
+    <link rel="stylesheet"  href="https://smaot.guanajuato.gob.mx/sitio/estilos2022/estilo_2022_sfia.css">
+
+
+
+    <!--link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"-->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" integrity="sha512-HK5fgLBL+xu6dm/Ii3z4xhlSUyZgTT9tuc/hSrtw6uzJOvgRr2a9jyxxT1ely+B+xFAmJKVSTbpM/CuL7qxO8w==" crossorigin="anonymous" />
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="js/jquery-1.11.3.min.js"><\/script>')</script>
+    <script src="https://code.jquery.com/ui/1.11.4/jquery-ui.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.blockUI/2.70/jquery.blockUI.min.js"></script>
+
+
+    <link href="https://code.jquery.com/ui/1.11.0/themes/smoothness/jquery-ui.css" rel="stylesheet" type="text/css" />
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            /*$.widget.bridge('uibutton', $.ui.button);
+            $.widget.bridge('uitooltip', $.ui.tooltip);
+
+            $(document).uitooltip({
+                hide: null,
+                position: {
+                    my: "center bottom-20",
+                    at: "center top",
+                    using: function (position, feedback) {
+                        $(this).css(position);
+                        $("<div>")
+                            .addClass("arrow")
+                            .addClass(feedback.vertical)
+                            .addClass(feedback.horizontal)
+                            .appendTo(this);
+                    }
+                }
+            });*/
+
+            $('#modal_search').on('shown.bs.modal', function () {
+                $(".search-field").focus();
+            });
+        });
+
+        /* FUNCIONES Javascript compartidas */
+
+        function normatividadArticulo(art_id) {
+            debugger;
+            $("#norm_documentos").html("<div style='text-align: center;'><img src='img/loading.gif' /></div>");
+            var url = "https://app.ecologiagto.mx/servicios/ws.php";
+            var doc_query = "?mod=2&art=";
+            $.getJSON(url + doc_query + art_id, function (json) {
+                var items = [];
+                $.each(json.norm_documentos, function (i, doc) {
+                    items.push("<div class='item' id='" + doc.id + "'><div class='doc_nombre'>" + doc.doc_nombre + ((doc.doc_status == 1) ? "" : " [Abrogado]") + "</div><div class='doc_descripcion'>" + doc.doc_descripcion + " (PDF, " + parseFloat(doc.doc_archivo_tam / 1048576).toFixed(2) + " MB) </div><div class='doc_descarga' onclick='downloadDocumento(" + doc.id + ",1);'>Descargar documento <i class='fa fa-download'></i></div><div class='clear'></div></div>");
+                });
+                var $listaDocumentos = $(items.join(""));
+                if (items.length > 0) {
+                    $("#norm_documentos").before("<div id='doc_categoria'>Normatividad Ambiental</div>");
+                    $("#norm_documentos").html("").append($listaDocumentos);
+                } else {
+                    $("#norm_documentos").remove();
+                }
+            });
+        }
+
+        function bibliotecaArticulo(art_id) {
+
+            $("#bibl_documentos").html("<div style='text-align: center;'><img src='img/loading.gif' /></div>");
+            var url = "https://app.ecologiagto.mx/servicios/ws.php";
+            var doc_query = "?mod=5&art=";
+            $.getJSON(url + doc_query + art_id, function (json) {
+                var items = [];
+                $.each(json.bibl_documentos, function (i, doc) {
+                    items.push("<div class='item' id='" + doc.id + "'><div class='doc_nombre'>" + doc.doc_nombre + "</div><div class='doc_descripcion row'><div class='col-md-2'><img src='https://app.ecologiagto.mx/servicios/archivosb/" + doc.doc_portada + "' style='max-width:128px; max-height:128px;' /></div><div class='col-md-10'><label>" + doc.doc_descripcion + " (PDF, " + parseFloat(doc.doc_archivo_tam / 1048576).toFixed(2) + " MB)</label></div></div><div class='doc_descarga' onclick='downloadDocumento(" + doc.id + ",2);'>Descargar documento <i class='fa fa-download'></i></div><div class='clear'></div></div>");
+                });
+                var $listaDocumentos = $(items.join(""));
+                if (items.length > 0) {
+                    $("#bibl_documentos").before("<div id='doc_categoria'>Biblioteca en l&iacute;nea</div>");
+                    $("#bibl_documentos").html("").append($listaDocumentos);
+                } else {
+                    $("#bibl_documentos").remove();
+                }
+            });
+        }
+
+        
+
+
+        function bibliotecaArticuloMon(art_id) {
+
+            $("#bibl_documentos_").html("<div style='text-align: center;'><img src='img/loading.gif' /></div>");
+            var url = "https://app.ecologiagto.mx/servicios/ws.php";
+            var doc_query = "?mod=5&art=";
+            $.getJSON(url + doc_query + art_id, function (json) {
+                var items = [];
+                $.each(json.bibl_documentos, function (i, doc) {
+                    items.push("<div class='item' id='" + doc.id + "'><div class='doc_nombre'>" + doc.doc_nombre + "</div><div class='doc_descripcion row'><div class='col-md-2'><img src='https://app.ecologiagto.mx/servicios/archivosb/" + doc.doc_portada + "' style='max-width:128px; max-height:128px;' /></div><div class='col-md-10'><label>" + doc.doc_descripcion + " (PDF, " + parseFloat(doc.doc_archivo_tam / 1048576).toFixed(2) + " MB)</label></div></div><div class='doc_descarga' onclick='downloadDocumento(" + doc.id + ",2);'>Descargar documento <i class='fa fa-download'></i></div><div class='clear'></div></div>");
+                });
+                var $listaDocumentos = $(items.join(""));
+                if (items.length > 0) {
+                    $("#bibl_documentos_").before("<div id='doc_categoria'>Biblioteca en l&iacute;nea</div>");
+                    $("#bibl_documentos_").html("").append($listaDocumentos);
+                } else {
+                    $("#bibl_documentos_").remove();
+                }
+            });
+        }
+
+        function downloadDocumento(doc_id, tipo) {
+            if (tipo == 1) {
+                var url = "https://app.ecologiagto.mx/servicios/archivo.php?id=" + doc_id;
+            } else if (tipo == 2) {
+                var url = "https://app.ecologiagto.mx/servicios/archivob.php?id=" + doc_id;
+            }
+
+            window.open(url);
+        }
+    </script>
+
+
+<!-- Estilo veda 2021 -->
+<!-- <link rel="stylesheet" href="css/style-veda.css"> -->
+
+
+</head>
+
+<body id="Contenido">
+<!-- Menu top -->
+<!-- Messenger Plugin de chat Code -->
+<div id="fb-root"></div>
+
+<!-- Your Plugin de chat code -->
+<div id="fb-customer-chat" class="fb-customerchat">
+</div>
+
+<script>
+  var chatbox = document.getElementById('fb-customer-chat');
+  chatbox.setAttribute("page_id", "371398486227348");
+  chatbox.setAttribute("attribution", "biz_inbox");
+</script>
+
+<!-- Your SDK code -->
+<script>
+  window.fbAsyncInit = function() {
+    FB.init({
+      xfbml            : true,
+      version          : 'v15.0'
+    });
+  };
+
+  (function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = 'https://connect.facebook.net/es_LA/sdk/xfbml.customerchat.js';
+    fjs.parentNode.insertBefore(js, fjs);
+  }(document, 'script', 'facebook-jssdk'));
+</script>
+
+<div id="google_translate_element2"></div>
+
+
+<header class="masthead" role="banner">
+        <!-- Top bar -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="row">
+                    <!-- CONTACT -->
+                    <div class="hidden-xs col-sm-6">
+                        <ul class="contact-options">
+                            <li class="phone">
+                                <a href="tel:473-735-2600" title="Llamanos"><span class="fa fa-phone"></span>  LLÁMANOS</a>
+                            </li>
+                            
+                            <li class="phone">
+                                <a href="escribenos" title="Escríbenos"><span class="fas fa-envelope"></span>ESCRÍBENOS</a>
+                            </li>
+                            <div class="rro"></div>
+                            <li class="phone">
+                                <a href="directorio" title="Directorio">DIRECTORIO</a>
+                            </li>
+                            <li class="phone">
+                                <a href="http://transparencia.guanajuato.gob.mx/transparencia/informacion_publica_pordependencia.php?dependencia=125" title="Transparencia">TRANSPARENCIA</a>
+                            </li>
+                            
+                        </ul>
+                    </div>
+                    <!-- /CONTACT -->
+                    <!-- SOCIAL -->
+                    <div class="col-xs-12 col-sm-6">
+                        <div class="social xs-center">
+                            
+                            <a href="https://www.instagram.com/aguagobgente/" title="Instagram"><span class="fab fa-instagram"></span></a>
+                            <a href="https://www.facebook.com/aguagobgente" title="Facebook"><span class="fab fa-facebook-square"></span></a>
+                            <a href="https://twitter.com/aguagobgente" title="Twitter"><span class="fab fa-twitter"></span></a>
+                            <!-- <a href="#" title="YouTube"><span class="fab fa-youtube"></span></a>
+                            <a href="#" title="TikTok"><span class="fab fa-tiktok"></span></a> -->
+                            <div class="rro lnh"></div>
+                            <!-- GTranslate: https://gtranslate.io/ -->
+                            <a href="#" onclick="doGTranslate('es|en');return false;" title="English" class="gflag nturl" style="background-position:-0px -0px;" data-uw-styling-context="true"><img src="https://flagicons.lipis.dev/flags/4x3/us.svg" alt="English" data-uw-styling-context="true"></a>
+                            <a href="#" onclick="doGTranslate('es|es');return false;" title="Español" class="gflag nturl" style="background-position:-600px -200px;" data-uw-styling-context="true"><img src="https://flagicons.lipis.dev/flags/4x3/mx.svg" alt="Español" data-uw-styling-context="true"></a>
+            
+                        </div>
+                    </div>
+                    <!-- /SOCIAL -->
+                </div>
+            </div>
+        </div>
+        <!-- Main menu -->
+        <div class="container">
+        <div class="row align-items-center">
+        <nav class="nav navbar-default">
+            <div class="">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle search" data-toggle="modal" data-target="#modal_search"><span class="fa fa-search"></span></button>
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main_menu" aria-expanded="false"><span class="fa fa-bars"></span></button>
+                    <a href="/" class="img-responsive"></a>
+
+                </div>
+                <div class="collapse navbar-collapse" id="main_menu">
+					<ul class="nav navbar-nav navbar-right hidden-xs search">
+                        <li>
+                            <a href="mapa-del-sitio"><span class="fa fa-sitemap"></span></a>
+                        </li>
+                        <li>
+                            <button type="button" class="search" data-toggle="modal" data-target="#modal_search"><span class="fa fa-search"></span></button>
+                        </li>
+                        
+                    </ul>
+                    <ul class="nav navbar-nav navbar-right main-menu">
+                        <li>
+                            <a href="#"><span class="fas fa-home"></span></a>
+                        </li>
+
+                        <li class="has-submenus">
+                            <div class="dropdown">
+                                <button class="btn btn-primary dropdown-toggle" type="button" data-toggle="dropdown">TEMAS
+                                <span class="caret"></span></button>
+                                <ul class="dropdown-menu">
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/avisos-de-privacidad">Avisos Privacidad</a></li>
+                                    <h6 class="dropdown-header">Medio Ambiente</h6>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/calidad-del-aire">Calidad del Aire</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/cambio-climatico/index.php">Cambio Climatico</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/verificacion-vehicular">Verificaci&oacute;n Vehicular</a></li>
+                                    </li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/manejo-integral-de-residuos">Manejo de Residuos</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/politica-ambiental">Política Ambiental</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/educacion_ambiental">Educación Ambiental</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/calidad-del-aire/212/SIstema-de-Monitoreo-y-Evaluación-de-Programas-Sociales-Estatales(SIMEG)">SIstema de Monitoreo y Evaluaci&oacute;n de Programas Sociales Estatales(SIMEG)</a></li>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <h6 class="dropdown-header">Ordenamiento Territorial</h6>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/ordenamiento-sustentable-del-territorio">Ordenamiento sustentable del territorio</a></li>
+                                    <!--li><a href="vivienda">Vivienda</a></li-->
+                                    <li><a href="http://mapas.ecologia.guanajuato.gob.mx/" target="_blank">GeoPortal</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/areas-naturales-protegidas">&Aacute;reas Naturales Protegidas</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/biodiversidad">Biodiversidad</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/zonas-metropolitanas">Zonas metropolitanas</a></li>
+                                    <li role="separator" class="divider"></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/foam/">Fondo Ambiental</a>
+                                    <li role="separator" class="divider"></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/informacion-sobre-tramites">Informaci&oacute;n sobre tr&aacute;mites</a>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/normatividad-ambiental">Normatividad Ambiental y de Ordenamiento Territorial</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/biblioteca-en-linea">Biblioteca en l&iacute;nea</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/papsa">PAPSA</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/papsrme">PAPSRME</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/centros-de-verificacion-vehicular">Centros de Verificaci&oacute;n Vehicular</a></li>
+                                    <li><a href="https://verifica.guanajuato.gob.mx/" target="_blank">Sistema de citas</a></li>
+                                    <li role="separator" class="divider"></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/eventos">Eventos</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/calendario-ambiental">Calendario Ambiental</a></li>
+                                    <li><a href="https://smaot.guanajuato.gob.mx/sitio/seica/">SEICA</a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li>
+                            <a href="https://smaot.guanajuato.gob.mx/sitio/conocenos" title="Conocenos">CONÓCENOS</a>
+                        </li>
+                        <li>
+                            <a href="https://smaot.guanajuato.gob.mx/sitio/directorio" title="Directorio">DIRECTORIO</a>
+                        </li>
+                        <li>
+                            <a href="https://smaot.guanajuato.gob.mx/sitio/tramites-y-servicios" title="Tr&aacute;mites y servicios">TR&Aacute;MITES Y SERVICIOS</a>
+                        </li>
+                        <!-- <li class="has-submenus">
+                            <div class="dropdown">
+                                <button class="btn btn-primary dropdown-toggle" type="button" data-toggle="dropdown">TRAMITES Y SERVICIOS
+                                <span class="caret"></span></button>
+                                <ul class="dropdown-menu">
+                                    <li><a href="tramites-y-servicios">TR&Aacute;MITES Y SERVICIOS</a></li>
+                                    <li><a href="siniestros-creditos">SINIESTROS DE CR&Eacute;DITOS DE VIVIENDA</a></li>
+                                </ul>
+                            </div>
+                        </li> -->
+                        <li>
+                            <a href="directorio" title="noticias">NOTICIAS</a>
+                        </li>
+                        <li class="has-submenus">
+                            
+                            <div class="dropdown">
+                                <button class="btn btn-primary dropdown-toggle" type="button" data-toggle="dropdown">TRANSPARENCIA
+                                <span class="caret"></span></button>
+                                <ul class="dropdown-menu">
+                                <!-- <li>
+                                    <a href="http://transparencia.guanajuato.gob.mx/transparencia/informacion_publica_pordependencia.php?dependencia=19"
+                                    target="_blank">Obligaciones de Transparencia - IEE</a></li> -->
+                                <li>
+                                    <a href="http://transparencia.guanajuato.gob.mx/transparencia/informacion_publica_pordependencia.php?dependencia=125"
+                                target="_blank">Obligaciones de Transparencia - SAMA</a></li>
+                                <!-- <li><a href="informacion-financiera-iee">Informaci&oacute;n Financiera - IEE</a></li> -->
+                                <li><a href="https://smaot.guanajuato.gob.mx/sitio/informacion-financiera-fifores">Informaci&oacute;n Financiera - FIFORES</a></li>
+                                <!-- <li><a href="informacion-financiera-coveg">Informaci&oacute;n Financiera - COVEG</a></li>
+                                <li><a href="informacion-financiera-coveg-historico">Informaci&oacute;n Financiera - COVEG (2013-2020)</a></li> -->
+                                <li><a href="http://periodico.guanajuato.gob.mx/downloadfile?dir=anio_2019&file=PO_34_2da_Parte_20190215_1610_19.pdf" target="_blank">C&oacute;digo de &Eacute;tica</a></li>
+                                <li><a href="https://smaot.guanajuato.gob.mx/sitio/upload/Transparencia/POA-2025.pdf" target="_blank">Programa Anual de Adquisiciones</a></li>
+                                <li><a href="https://smaot.guanajuato.gob.mx/sitio/upload/Transparencia/PADA-2025.pdf" target="_blank">Programa Anual de Desarrollo Archivístico</a></li>
+                                <li><a href="https://smaot.guanajuato.gob.mx/sitio/upload/informe_contraloria_social_pse_smaot.pdf" target="_blank">Informe Contraloría Social PSE</a></li>
+                                </ul>
+                            </div>
+
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        </div>
+    </div>
+        <div class="botbar">
+        	<div class="barC1"></div>
+        	<div class="barC2"></div>
+    	</div>
+    </header>
+
+
+
+<!-- Header -->
+
+<!-- Estilo veda 2021 -->
+<div class="container-fluid hidden-xs navbar-default" id="encabezado">
+
+
+</div>
+
+<!--div class="row visible-xs" style="height: 40px; padding: 0; margin: 0;"></div>
+
+<div id="espacio" class="visible-xs"></div-->
+    <script>
+        revisar_smartbanner();
+        var refreshIntervalId = setInterval(revisar_smartbanner, 500);
+
+        function revisar_smartbanner(){
+            if($(".smartbanner-show .smartbanner").is(':visible'))
+            {
+                $("#espacio").css('margin-top','0px');
+            }else{
+                $("#espacio").css('margin-top','20%');
+                clearInterval(refreshIntervalId);
+            }
+        }
+    </script>
+<style>
+	#anp_centros_ecoturismo_cont {
+    display: none !important;
+}
+</style>
+<!-- Go to www.addthis.com/dashboard to customize your tools -->
+<script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-4dc4644838c48c85"></script>
+
+    <div class="container" id="ubicacion"><a href="/">Inicio</a> <i
+                class="fa fa-angle-right"></i> Aviso de Privacidad de la App "Mi Monarca"</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-sm-8 col-md-8 col-lg-8">
+            <div id="articulo">
+                <div id="titulo">Aviso de Privacidad de la App "Mi Monarca"</div>
+                <h2 class="alert alert-warning text-center hidden" id="msg_tech">Lo sentimos, estamos experimentando
+                    algunos problemas técnicos.<br> Estamos trabajando para solucionarlo lo antes posible.</h2>
+
+<!-- <p><span style="font-size:22pt"><span style="font-family:&quot;Helvetica Neue&quot;">Aviso de Privacidad Integral de la App "Mi Monarca"</span></span></p> -->
+
+<p style="text-align:justify">La Secretar&iacute;a del Agua y Medio Ambiente (otrora Secretar&iacute;a ed Medio Ambiente y Ordenamiento Territorial) del Estado de Guanajuato, con domicilio en calle Aldana, n&uacute;mero 12, colonia Pueblito de Rocha, municipio de Guanajuato, c&oacute;digo postal 36040, del estado de Guanajuato, es el sujeto obligado y responsable del tratamiento de los datos personales que se recaban de forma general a trav&eacute;s de la aplicaci&oacute;n m&oacute;vil &ldquo;<strong>Mi Monarca</strong>&rdquo;, los cuales ser&aacute;n protegidos conforme a lo dispuesto por la Ley General de Protecci&oacute;n de Datos Personales en Posesi&oacute;n de Sujetos Obligados, y dem&aacute;s normatividad que resulte aplicable; dichos datos son los listados en el apartado siguientes.</p>
+
+
+<h3>Datos personales que se recolectan en la Aplicaci&oacute;n &ldquo;Mi Monarca&rdquo; y la finalidad del tratamiento</h3>
+
+<p style="text-align:justify">Los datos personales que se recaban a trav&eacute;s de la aplicaci&oacute;n m&oacute;vil &ldquo;<strong>Mi Monarca</strong>&rdquo;, es: nombre(s), apellido(s), ubicaci&oacute;n geogr&aacute;fica y correo electr&oacute;nico. Los datos como nombre(s), apellido(s) y correo electr&oacute;nico, se obtienen a trav&eacute;s de las plataformas de autenticaci&oacute;n que se establezcan en la aplicaci&oacute;n bajo el protocolo OAuth (Open Authorization es un est&aacute;ndar abierto que permite flujos simples de autorizaci&oacute;n para sitios web o aplicaciones inform&aacute;ticas). Ser&aacute;n utilizados para las siguientes finalidades: Contar con una presentaci&oacute;n del perfil del usuario dentro de la aplicaci&oacute;n, y eventualmente llegar a tener una comunicaci&oacute;n directa con el usuario a trav&eacute;s de correo electr&oacute;nico para temas relativos al monitoreo de la <em>Mariposa Monarca</em>, registrar la ubicaci&oacute;n geogr&aacute;fica de los registros de avistamientos, así como los que se especifican en los <a href="https://smaot.guanajuato.gob.mx/sitio/terminos_y_condiciones_mi_monarca">Terminos y condiciones</a>.</p>
+
+
+<h3>Fundamento legal para llevar a cabo el tratamiento</h3>
+
+<p style="text-align:justify">La Secretar&iacute;a de Medio Ambiente y Ordenamiento Territorial del Estado de Guanajuato trata los datos personales antes se&ntilde;alados con fundamento n los art&iacute;culos 3 fracci&oacute;n I, 34, 36, 37, 38, 40, 42, 62, 63, 64, 65, 67 y 68 de la Ley de Protecci&oacute;n de Datos Personales en Posesi&oacute;n de Sujetos Obligados para el Estado de Guanajuato, publicada en el Peri&oacute;dico Oficial del Gobierno del Estado de Guanajuato el 14 de julio de 2017.</p>
+
+
+<h3>Mecanismo para ejercer sus derechos de acceso, rectificaci&oacute;n, cancelaci&oacute;n u oposici&oacute;n de sus datos personales (ARCO)</h3>
+
+<p style="text-align:justify">El titular de los datos podr&aacute; ejercer sus derechos ARCO por medio de correo electr&oacute;nico a la direcci&oacute;n <a href="mailto:smaot.ti@guanajuato.gob.mx" style="color:#0563c1; text-decoration:underline">smaot.ti@guanajuato.gob.mx</a> enviado desde el mismo correo con el que se haya registrado en la aplicaci&oacute;n m&oacute;vil, indicando el proceso ARCO correspondiente.</p>
+
+
+<p style="text-align:justify">En el caso de cancelaci&oacute;n (baja del usuario), los datos de <em>nombre</em>, <em>apellidos</em> y <em>correo electr&oacute;nico</em>, ser&aacute;n cambiados por An&oacute;nimo, An&oacute;nimo y <i>anonimoID@smaot.app</i> (sustituyendo ID por el identificador correspondiente de la base de datos), de igual manera se eliminar&aacute; la relaci&oacute;n de la cuenta local con la del proveedor de Oauth con el que se haya identificado en el sistema. Los registros y fotograf&iacute;as que se hayan registrado permanecer&aacute;n activos de acuerdo con los t&eacute;rminos y condiciones de uso de la aplicaci&oacute;n m&oacute;vil &ldquo;Mi Monarca&rdquo;.</p>
+
+
+<p style="text-align:justify">Para el caso de oposici&oacute;n, el usuario no tendr&aacute; la posibilidad de utilizar los servicios de registro de avistamientos y consulta de perfil que se ponen a disposici&oacute;n a trav&eacute;s de la aplicaci&oacute;n m&oacute;vil &ldquo;Mi Monarca&rdquo;.</p>
+
+
+<h3>Transferencia de datos personales</h3>
+
+<p style="text-align:justify">Se hace de su conocimiento que sus datos personales podr&aacute;n ser transmitidos a otras autoridades siempre y cuando los datos se utilicen para el ejercicio de facultades propias de las mismas, adem&aacute;s de otras transmisiones previstas en el art&iacute;culo 97 de la Ley de Protecci&oacute;n de Datos Personales en Posesi&oacute;n de Sujetos Obligados para el Estado de Guanajuato.</p>
+
+
+<h3>Cambios al aviso de privacidad</h3>
+
+<p style="text-align:justify">En caso de existir una modificaci&oacute;n a este aviso de privacidad, se notificar&aacute; a trav&eacute;s del propio portal https://smaot.guanajuato.gob.mx/sitio/aviso_de_privacidad</p>
+
+</div>
+</div>
+
+</div>
+</div>
+
+
+<!-- Search field -->
+<div class="modal search fade" id="modal_search" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-body">
+            <form method="get" action="buscar.php">
+                <input type="text" name="q" class="search-field" placeholder="Buscar" value="">
+            </form>
+        </div>
+    </div>
+</div>
+<!-- /Search field -->
+<style type="text/css">
+    .masfoot{
+        text-align: left;
+    }
+    .masfoot a{
+        color: white;
+        cursor: pointer;
+    }
+</style>
+
+
+
+<!-- Script Chat -->
+<script  async defer type="text/javascript" src="https://www.guanajuato.gob.mx/cgob2/js/compiled/chat_popup.js"></script>
+	<script   async defer type="text/javascript">
+		Mibew.ChatPopup.init({
+		"id": "594be0ea25978f9a",
+		"url": "\http://www.guanajuato.gob.mx/aviso-privacidadt.php",
+		"preferIFrame": true,
+		"modSecurity": false,
+		"width": 640,
+		"height": 480,
+		"resizable": true,
+		"styleLoader": "\https://www.guanajuato.gob.mx/cgob2\/index.html\/chat\/style\/popup"
+		});
+
+	</script>
+	<script  async defer  type="text/javascript">
+		function abreAP(lnk) {
+		window.open(lnk, "Aviso", "width=550,height=550,scrollbars=yes,location=no,menubar=0,toolbar=0");
+		}
+
+	</script>
+	<script  async defer >
+		(function (d) {
+		var s = d.createElement("script");
+		s.setAttribute("data-account", "9HnNMax2Vu");
+		s.setAttribute("src", "https://cdn.userway.org/widget.js");
+		(d.body || d.head).appendChild(s);
+		})(document)
+
+	</script>
+	<noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website
+		accessibility</a></noscript>
+
+    <!-- Accesibilidad -->
+
+
+    <style type="text/css">
+
+		a.gflag {
+		vertical-align: middle;
+		font-size: 16px;
+		padding: 1px 0;
+		background-repeat: no-repeat;
+		background-image: url(//gtranslate.net/flags/16.png);
+		}
+
+		a.gflag img {
+		border: 0;
+		}
+
+		a.gflag:hover {
+		background-image: url(//gtranslate.net/flags/16a.png);
+		}
+
+		#goog-gt-tt {
+		display: none !important;
+		}
+
+		.goog-te-banner-frame {
+		display: none !important;
+		}
+
+		.goog-te-menu-value:hover {
+		text-decoration: none !important;
+		}
+
+		body {
+		top: 0 !important;
+		}
+
+		#google_translate_element2 {
+		display: none !important;
+		}
+
+
+        </style>
+	<div id="google_translate_element2"></div>
+	<script type="text/javascript">
+		function googleTranslateElementInit2() {
+		new google.translate.TranslateElement({
+			pageLanguage: 'es',
+			autoDisplay: false
+		}, 'google_translate_element2');
+		}
+	</script>
+	<script type="text/javascript"
+
+		src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit2"></script>
+
+
+	<script type="text/javascript">
+		/* <![CDATA[ */
+		eval(function (p, a, c, k, e, r) {
+		e = function (c) {
+			return (c < a ? '' : e(parseInt(c / a))) + ((c = c % a) > 35 ? String.fromCharCode(c +
+				29) : c
+			.toString(36))
+		};
+		if (!''.replace(/^/, String)) {
+			while (c--) r[e(c)] = k[c] || e(c);
+			k = [function (e) {
+			return r[e]
+			}];
+			e = function () {
+			return '\\w+'
+			};
+			c = 1
+		};
+		while (c--)
+			if (k[c]) p = p.replace(new RegExp('\\b' + e(c) + '\\b', 'g'), k[c]);
+		return p
+		}('6 7(a,b){n{4(2.9){3 c=2.9("o");c.p(b,f,f);a.q(c)}g{3 c=2.r();a.s(\'t\'+b,c)}}u(e){}}6 h(a){4(a.8)a=a.8;4(a==\'\')v;3 b=a.w(\'|\')[1];3 c;3 d=2.x(\'y\');z(3 i=0;i<d.5;i++)4(d[i].A==\'B-C-D\')c=d[i];4(2.j(\'k\')==E||2.j(\'k\').l.5==0||c.5==0||c.l.5==0){F(6(){h(a)},G)}g{c.8=b;7(c,\'m\');7(c,\'m\')}}',
+		43, 43,
+		'||document|var|if|length|function|GTranslateFireEvent|value|createEvent||||||true|else|doGTranslate||getElementById|google_translate_element2|innerHTML|change|try|HTMLEvents|initEvent|dispatchEvent|createEventObject|fireEvent|on|catch|return|split|getElementsByTagName|select|for|className|goog|te|combo|null|setTimeout|500'
+		.split('|'), 0, {}))
+		/* ]]> */
+	</script>
+
+<!-- FOOTER -->
+<footer class="masfoot">
+
+
+  <div class="container">
+        <div class="row">
+        <div class="col-xs-12 col-sm-3 naranja-icons">
+          <img class="mt-3" src="https://smaot.guanajuato.gob.mx/sitio/img/logo_2022.png" style="    max-width: 100%;margin: 20px 0px;">
+          <label class="marginb-t mgt-2">ATENCIÓN CIUDADANA</label>
+          <label><i class="fas fa-phone"></i> 473 735 2600</label>
+          <!-- <label><i class="fab fa-whatsapp"></i> 477 274 5825</label> -->
+          <label><i class="fas fa-envelope"></i> <a class="reporte_a" href="mailto:smaot@guanajuato.gob.mx">smaot@guanajuato.gob.mx</a></label>
+
+        </div>
+        <div class="col-xs-12 col-sm-3">
+          <img src="https://smaot.guanajuato.gob.mx/sitio/img/igualdad.png" style="max-width: 99px;margin-bottom: 20px;">
+          <label class="marginb-t mgt-2">NUESTRA SEDE</label>
+          <p><a href="https://goo.gl/maps/JJc97bb9bJVKLXEE8" target="_blank"><p><i class="fas fa-map-marker-alt"></i> Aldana 12 esq. República Mexicana,<br/>
+                Col. Pueblito de Rocha, C.P. 36040<br/>
+                Guanajuato, Guanajuato, México</p><br/>
+                <p><a href="https://goo.gl/maps/UGwhUWXU3sasRgSR6" target="_blank"><p><i class="fas fa-map-marker-alt"></i> Conjunto Administrativo Pozuelos<br/> Vialidad 1 s/n,<br/>
+                Col. Centro, C.P. 36000<br/>
+                Guanajuato, Guanajuato, México</p><br>
+
+
+        </div>
+        <div class="col-xs-12 col-sm-3 mgt-4">
+          <label class="marginb-t">UNIDAD DE TRANSPARENCIA DEL PODER EJECUTIVO</label>
+
+          <p>
+          <a href="https://transparencia.guanajuato.gob.mx/transparencia/informacion_publica_micrositio.php?dependencia=125" target="_blank" rel="noopener"><label style="cursor: pointer !important;">· Directorio</label></a><br>
+                <a href="https://transparencia.guanajuato.gob.mx/transparencia/informacion_publica_estructura.php" target="_blank" rel="noopener"><label style="cursor: pointer !important;">· Estructura orgánica</label></a><br>
+                <a href="https://transparencia.guanajuato.gob.mx/transparencia/informacion_publica_tabulador.php" target="_blank" rel="noopener"><label style="cursor: pointer !important;">· Tabulador de sueldos</label></a><br>
+                <a href="https://transparencia.guanajuato.gob.mx/transparencia/informacion_publica_metas.php" target="_blank" rel="noopener"><label style="cursor: pointer !important;">· Indicadores y metas</label></a><br>
+                <a href="https://strc.guanajuato.gob.mx/auditoriaspracticadas/" target="_blank" rel="noopener"><label style="cursor: pointer !important;">· Auditorías</label></a><br>
+                <a href="https://transparencia.guanajuato.gob.mx//acceso_informacion/solicitudes.php" target="_blank" rel="noopener"><label style="cursor: pointer !important;">· Solicitudes respondidas</label></a><br>
+                <a href="http://portaldgi.guanajuato.gob.mx/CuentaPublica/public/main" target="_blank" rel="noopener"><label style="cursor: pointer !important;">· Cuenta pública</label></a><br>
+                <a href="https://transparencia.guanajuato.gob.mx/conocenos/aviso_privacidad.php" target="_blank" rel="noopener"><label style="cursor: pointer !important;">· Aviso de privacidad integral</label></a>
+          </p>
+
+        </div>
+        <div class="col-xs-12 col-sm-3 mgt-4">
+          <label class="marginb-t">SÍGUENOS EN NUESTRAS REDES</label>
+
+          <a href="https://www.facebook.com/aguagobgente" target="_blank" rel="noopener"><label class="marginb-t"><i class="fab fa-facebook-square"></i> @aguagobgente</label></a><br>
+                <a href="https://twitter.com/aguagobgente" target="_blank" rel="noopener"><label class="marginb-t"><i class="fab fa-twitter"></i> @aguagobgente</label></a><br>
+				<a href="https://www.instagram.com/aguagobgente"><label class="marginb-t"><i class="fab fa-instagram"></i> @aguagobgente</label></a>
+          <!-- <a href="https://www.youtube.com/channel/UCdt5yCb992MlohnJQJa6S9A"><label class="marginb-t"><i class="fab fa-youtube"></i> @gobiernogto</label></a>
+          <a href="https://www.tiktok.com/@gobiernogto"><label class="marginb-t"><i class="fab fa-tiktok"></i> @gobiernogto</label></a>
+          <a href="https://open.spotify.com/show/3BCN6UEq9kD7HWtWJd9yNg?si=6H7bP1ReQSC7Qygd7x1nBQ"><label class="marginb-t"><i class="fab fa-spotify"></i> @gobiernogto</label></a> -->
+
+        </div>
+
+    </div>
+    <div class="row">
+      <div class="col-xs-12 col-sm-4 mgb-4">
+        <img class="mt-3" src="https://smaot.guanajuato.gob.mx/sitio/img/reportar.png" style="width: 20px;">
+        ¿Existe algún problema con esta página? <a class="reporte_a" href="mailto:soporte@guanajuato.gob.mx">Repórtalo aquí.</a>
+      </div>
+      <div class="col-xs-12 col-sm-4 mgb-4">
+        <a class="reporte_a" href="https://smaot.guanajuato.gob.mx/sitio/upload/Aviso_Privacidad.pdf">Aviso de privacidad </a> | <a class="reporte_a" href="https://smaot.guanajuato.gob.mx/sitio/upload/Aviso_Privacidad_Simplificado.pdf">Aviso de privacidad Apps</a>
+      </div>
+      <div class="col-xs-12 col-sm-4 mgb-4">
+        © 2022 Gobierno del Estado de Guanajuato
+      </div>
+    </div>
+        </div>
+		
+	</footer>
+
+
+<!-- <div class="row visible-sm visible-xs" style="height: 48px; padding: 0; margin: 0; background-color:#003AB3;"></div> -->
+<!-- Accesibilidad Plugin -->
+<div style="display:none;" id="moduloAccesibilidad2" >
+    <div class="ocultaAccesible" style="background-color: transparent;padding: 0px 0px 0px 11px;"><img id="cerrarAccesibleT" title="Cerrar" src="https://www.guanajuato.gob.mx/imagesD/x-acs.svg"></div>
+    <div  id="_biggtxt" ><img title="Aumentar Texto" class="biggertxt"  src="img/txt+.svg"></div>
+    <div id="_smalltxt"  ><img title="Reducir Texto"  class="accesible1" src="img/txt-.svg"></div>
+    <div  id="lecturaSeleccionV2" ><img title="Activar Lectura" class="accesible1" src="img/audio-.svg"></div>
+    <div  id="reconocimientoVozV2" style="" class="activoAccesibilidad"><img title="Activar Microfono" class="accesible1" src="img/micro-.svg"></div>
+    <div  id="zoominV2" ><img title="Aumentar tamaño de contenido" class="accesible1" src="img/lupa+.svg"></div>
+    <div  id="zoomoutV2" ><img title="Restablecer tamaño" class="accesible1" src="img/lupa-.svg"></div>
+</div>
+
+<!-- Bootstrap core JavaScript
+================================================== -->
+<!-- Latest compiled and minified JavaScript -->
+<!--<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js" integrity="sha384-0mSbJDEHialfmuBBQP6A4Qrprq5OVfW37PRR3j5ELqxss1yVqOtnepnHVP9aJ7xS" crossorigin="anonymous"></script>-->
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+<!-- <script src="js/bootstrap.min.js"></script>-->
+<script src="https://smaot.guanajuato.gob.mx/sitio/js/jquery.mobile.min.js"></script>
+<!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+<script src="https://smaot.guanajuato.gob.mx/sitio/js/ie10-viewport-bug-workaround.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/annyang/2.5.0/annyang.min.js"></script>
+<script src="https://code.responsivevoice.org/responsivevoice.js"></script>
+<script type="text/javascript" src="https://smaot.guanajuato.gob.mx/sitio/js/reproduccionTexto.js"></script>
+
+<script>
+    (function (i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r;
+        i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+        a = s.createElement(o),
+            m = s.getElementsByTagName(o)[0];
+        a.async = 1;
+        a.src = g;
+        m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-23758652-1', 'auto');
+    ga('require', 'linkid');
+    ga('send', 'pageview');
+
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-80350501-30"></script><script>window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'UA-80350501-30');</script>
+
+<!-- Place this tag in your head or just before your close body tag -->
+<script type="text/javascript" src="https://apis.google.com/js/plusone.js">
+  {lang: 'es-419'}
+</script>
+
+</body>
+</html>
